@@ -1,0 +1,173 @@
+        body {
+            font-size: 16px;
+        }
+        @media (max-width: 600px) {
+            body {
+                font-size: 14px; /* Nhỏ hơn trên điện thoại */
+            }
+        }
+        a{
+            text-decoration: none;
+        }
+        /* header uwu */
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f8f8;
+        }
+        
+        header {
+            background-color: #202C39;
+            color: white;
+            padding: 20px 0;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        
+        .logo img {
+            width: 120px; /* Điều chỉnh kích thước logo */
+        }
+        
+        .search-bar {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        #search-input {
+            padding: 8px;
+            font-size: 14px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            width: 200px;
+        }
+        
+        #search-btn {
+            padding: 8px 15px;
+            font-size: 14px;
+            border: none;
+            background-color: #B0ADCD;
+            color: #000000;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        
+        #search-btn:hover {
+            background-color: #A7A2C0;
+        }
+        
+        .nav-menu ul {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .nav-menu ul li {
+            list-style: none;
+        }
+        
+        .nav-menu ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 15.5px;
+            padding: 8px;
+            transition: background-color 0.3s;
+            position: relative;
+            right: 18px;
+            top: 8px;
+        }
+        
+        .nav-menu ul li a:hover {
+            background-color: #B0ADCD;
+            border-radius: 5px;
+        }
+        
+        .login-btn a {
+            text-decoration: none;
+            color: black;
+            background-color: #B0ADCD;
+            padding: 7px 14px;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        
+        .login-btn a:hover {
+            background-color: #A7A2C0;
+        }
+        
+        
+        .product-container {
+            display: flex;
+            justify-content: center;
+            margin: 50px auto;
+            max-width: 900px;
+            background: #9f63ff;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid black;
+        }
+
+        .product-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 8px;
+        }
+
+        .product-info {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .price {
+            font-size: 20px;
+            color: #000000;
+        }
+
+        button {
+            background: #b0adcd;
+            color: rgb(0, 0, 0);
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            position: relative;
+            top: 5px;
+        }
+
+        button:hover {
+            background: #a7a2c0;
+        }
+
+        .container h2{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 200;
+            font-size: xx-large;
+        }
+        .container h5 p{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #scrollTopBtn {
+            position: fixed;
+            top: 630px;
+            right: 20px;
+            display: none; /* Ẩn mặc định */
+            z-index: 1000;
+            border: 1px solid #B0ADCD;
+            border-radius: 50px;
+            padding: 10px 15px;
+            font-size: 16px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            background-color: #B0ADCD;
+            color: #000;
+            width: 120px;
+            height: 60px;
+        }
